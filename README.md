@@ -18,7 +18,7 @@ User Stories
 
 8. US-08: As a student, I want to track my progress so that I can monitor my learning.
 
-9. MoSCoW Prioritization
+##  MoSCoW Prioritization
 
 Must Have
 
@@ -41,6 +41,6 @@ Won't Have
 1. Live Chat Feature
 2. Online Certificate Generation
 
-Conclusion
+ ## Conclusion
 
 MoSCoW technique helps to prioritize important features for the initial release.
