@@ -17,3 +17,30 @@ User Stories
 7. US-07: As an instructor, I want to upload study materials so that students can access resources.
 
 8. US-08: As a student, I want to track my progress so that I can monitor my learning.
+
+9. MoSCoW Prioritization
+
+Must Have
+
+1. User Registration
+2. User Login
+3. Browse Courses
+4. Enroll in Courses
+
+Should Have
+
+1. Watch Course Videos
+2. Upload Study Materials
+
+Could Have
+
+1. Track Student Progress
+
+Won't Have
+
+1. Live Chat Feature
+2. Online Certificate Generation
+
+Conclusion
+
+MoSCoW technique helps to prioritize important features for the initial release.
