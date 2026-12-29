@@ -1,6 +1,6 @@
 # Online-Learning-Management-System
 Online Learning Management System is a web-based platform where students can access courses, learn online, and instructors can manage courses and track student progress.
-User Stories
+User Stories.
 
 1. US-01: As a student, I want to register an account so that I can access online courses.
 
